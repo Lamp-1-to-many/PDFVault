@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pdfvault-v1';
+const CACHE_NAME = 'pdfvault-v2';
 const APP_SHELL = [
   './',
   './index.html',
